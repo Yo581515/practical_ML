@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Saved models (can be big)
+*.pkl
+*.joblib
+
+# OS files
+Thumbs.db
+.DS_Store
