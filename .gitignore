@@ -19,3 +19,6 @@ __pycache__/
 # OS files
 Thumbs.db
 .DS_Store
+
+# Battery folder (cloned repo with its own git)
+battery/
